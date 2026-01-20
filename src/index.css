@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  scrollbar-width: none;
+}
+
+
+.menu-link {
+  @apply text-[#003087] font-medium text-[16px] hover:text-blue-600 transition;
+}
+
+.mega-title {
+  @apply text-[#003087] font-semibold mb-3;
+}
+
+.mega-list li {
+  @apply text-sm text-gray-600 hover:text-[#003087] cursor-pointer mb-2;
+}
+
+.mobile-link {
+  @apply block text-[#003087] font-medium px-2 py-2 rounded hover:bg-gray-100;
+}
